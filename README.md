@@ -87,4 +87,10 @@ Place a YAML file next to each song in your S3 metadata prefix. See `metadata.ex
 
 ## S3 key encoding
 
-S3 doesn't support some special characters in object keys. The player escapes them in the format `__{urlEncodedHex}__`. For example, `/` becomes `__2F__` and `:` becomes `__3A__`.
+S3 doesn't support some special characters in object keys. Escape them in the format `__{urlEncodedHex}__`. For example, `/` becomes `__2F__` and `:` becomes `__3A__`.
+
+---
+
+## Mobile playback
+
+To keep music playing when the screen is off, set your browser's battery usage to "Unrestricted" (on Android: Settings → Apps → your browser → Battery → Unrestricted). Otherwise, the system may pause or mute playback in the background.
